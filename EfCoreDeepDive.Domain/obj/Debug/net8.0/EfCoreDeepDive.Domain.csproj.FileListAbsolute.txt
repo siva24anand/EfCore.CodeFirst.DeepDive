@@ -1,0 +1,11 @@
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\bin\Debug\net8.0\EfCoreDeepDive.Domain.deps.json
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\bin\Debug\net8.0\EfCoreDeepDive.Domain.dll
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\bin\Debug\net8.0\EfCoreDeepDive.Domain.pdb
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\obj\Debug\net8.0\EfCoreDeepDive.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\obj\Debug\net8.0\EfCoreDeepDive.Domain.AssemblyInfoInputs.cache
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\obj\Debug\net8.0\EfCoreDeepDive.Domain.AssemblyInfo.cs
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\obj\Debug\net8.0\EfCoreDeepDive.Domain.csproj.CoreCompileInputs.cache
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\obj\Debug\net8.0\EfCoreDeepDive.Domain.dll
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\obj\Debug\net8.0\refint\EfCoreDeepDive.Domain.dll
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\obj\Debug\net8.0\EfCoreDeepDive.Domain.pdb
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Domain\obj\Debug\net8.0\ref\EfCoreDeepDive.Domain.dll

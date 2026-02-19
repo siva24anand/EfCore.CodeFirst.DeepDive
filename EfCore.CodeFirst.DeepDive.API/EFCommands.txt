@@ -1,0 +1,10 @@
+﻿dotnet ef --version
+
+dotnet tool install --global dotnet-ef
+
+
+
+dotnet ef migrations add InitialCreate --project efcoredeepdive.infrastructure --startup-project efcore.codefirst.deepdive.api
+
+dotnet ef database update --project efcoredeepdive.infrastructure --startup-project efcore.codefirst.deepdive.api
+

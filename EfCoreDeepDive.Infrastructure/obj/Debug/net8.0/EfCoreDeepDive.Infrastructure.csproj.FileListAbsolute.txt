@@ -1,0 +1,17 @@
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\bin\Debug\net8.0\EfCoreDeepDive.Infrastructure.deps.json
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\bin\Debug\net8.0\EfCoreDeepDive.Infrastructure.dll
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\bin\Debug\net8.0\EfCoreDeepDive.Infrastructure.pdb
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\bin\Debug\net8.0\EfCoreDeepDive.Domain.dll
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\bin\Debug\net8.0\EfCoreDeepDive.Domain.pdb
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\EfCoreDeepDive.Infrastructure.csproj.AssemblyReference.cache
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\EfCoreDeepDive.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\EfCoreDeepDive.Infrastructure.AssemblyInfoInputs.cache
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\EfCoreDeepDive.Infrastructure.AssemblyInfo.cs
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\EfCoreDeepDive.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\EfCoreDe.D2103FF9.Up2Date
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\EfCoreDeepDive.Infrastructure.dll
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\refint\EfCoreDeepDive.Infrastructure.dll
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\EfCoreDeepDive.Infrastructure.pdb
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\ref\EfCoreDeepDive.Infrastructure.dll
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\bin\Debug\net8.0\EfCoreDeepDive.Infrastructure.runtimeconfig.json
+C:\Siva\Study\Projects\DotNet\EfCore.CodeFirst.DeepDive\EfCoreDeepDive.Infrastructure\obj\Debug\net8.0\EfCoreDeepDive.Infrastructure.genruntimeconfig.cache
